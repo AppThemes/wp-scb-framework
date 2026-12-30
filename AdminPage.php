@@ -33,7 +33,7 @@ abstract class scbAdminPage {
 	protected $option_name;
 
 	// l10n
-	protected $textdomain;
+	protected $textdomain = '';
 
 	protected $nonce;
 
